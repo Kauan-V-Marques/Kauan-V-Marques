@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Kauan 👋</h1>
+<h1 align="center">Olá, eu sou o Kauan </h1>
 
 <p align="center">
   <b>Estudante de Engenharia da Computação na Facens</b> · Sorocaba, SP<br>
@@ -13,19 +13,19 @@
 
 ---
 
-### 🧑‍💻 Sobre mim
+###  Sobre mim
 
 Estou no 8º semestre de Engenharia da Computação na Facens. Gosto de desenvolver em várias frentes: programação, eletrônica, mecânica e design. Para mim, engenharia é resolver problemas, e é isso que me motiva: quanto maior o desafio, melhor.
 
-- 🔧 **Hoje:** estagiário de engenharia de sustentação, no desenvolvimento e manutenção de software para sistemas semafóricos
-- 🤖 **Robótica:** capitão de eletrônica da equipe OmegaBotz, liderando circuitos e sistemas embarcados
-- 🧪 **Antes:** estagiário de projetos no LINCE, o Laboratório de Inovação e Competições da Facens, com modelagem 3D, ajustes mecânicos e integração eletrônica
-- 🔬 **Pesquisa:** AGV teleoperado com realidade aumentada (projeto de extensão da Facens)
-- 🏆 **Competições:** 8 competições de robótica desde 2024 com a OmegaBotz, com troféus conquistados em equipe
-- 🌎 **Idiomas:** português nativo, inglês avançado, espanhol intermediário e japonês básico
-- 📫 **Aberto a novas oportunidades**
+-  **Hoje:** estagiário de engenharia de sustentação, no desenvolvimento e manutenção de software para sistemas semafóricos
+-  **Robótica:** capitão de eletrônica da equipe OmegaBotz, liderando circuitos e sistemas embarcados
+-  **Antes:** estagiário de projetos no LINCE, o Laboratório de Inovação e Competições da Facens, com modelagem 3D, ajustes mecânicos e integração eletrônica
+-  **Pesquisa:** AGV teleoperado com realidade aumentada (projeto de extensão da Facens)
+-  **Competições:** 8 competições de robótica desde 2024 com a OmegaBotz, com troféus conquistados em equipe
+-  **Idiomas:** português nativo, inglês avançado, espanhol intermediário e japonês básico
+-  **Aberto a novas oportunidades**
 
-### 🛠️ Tecnologias
+###  Tecnologias
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,cs,c,cpp,java,js,html,css,ruby&perline=9" alt="Python, C#, C, C++, Java, JavaScript, HTML, CSS, Ruby"><br>
@@ -37,7 +37,7 @@ Estou no 8º semestre de Engenharia da Computação na Facens. Gosto de desenvol
 **Hardware:** modelagem 3D (CAD), Altium Designer, circuitos eletrônicos, sistemas embarcados (Arduino, ESP32, PlatformIO)<br>
 **Também:** Assembly, Pascal, pandas, Jupyter, Excel (VBA) e Power BI
 
-### 🚀 Projetos em destaque
+###  Projetos em destaque
 
 **[AGV Teleoperado com Realidade Aumentada](https://github.com/Kauan-V-Marques/AGV)**<br>
 Interface web para pilotar a distância um AGV (veículo guiado automaticamente) de baixo custo, com vídeo RGB, mapa de profundidade do Kinect v1 e HUD de telemetria sobre o vídeo. O AGV aprende a dirigir com o operador e mapeia o ambiente sem encoders. Projeto de extensão desenvolvido em equipe e base de um artigo de pesquisa.<br>
@@ -71,7 +71,7 @@ Cada projeto das tabelas (menos o currículo) tem testes automatizados rodando n
 
 <sub>Primeiros projetos: [jogo da velha em C](https://github.com/Kauan-V-Marques/jogo-da-velha-c) e [estudos de Python](https://github.com/Kauan-V-Marques/Python-aulas).</sub>
 
-### 🏆 Conquistas
+###  Conquistas
 
 - **Competições de robótica** com a equipe OmegaBotz, com troféus conquistados em equipe:
   - RSM Challenge Internacional: 2024, 2025 e 2026 (Mogi das Cruzes, SP)
@@ -89,11 +89,11 @@ Cada projeto das tabelas (menos o currículo) tem testes automatizados rodando n
 
 I'm a Computer Engineering student at Facens (Sorocaba, Brazil), in my 8th semester. I love building across disciplines: software, electronics, mechanics and design. To me, engineering is about solving problems, and that's what drives me: the bigger the challenge, the better.
 
-- 🔧 **Now:** sustaining engineering intern, developing and maintaining software for traffic signal systems
-- 🤖 **Robotics:** electronics captain of the OmegaBotz team, leading circuits and embedded systems
-- 🧪 **Before:** project intern at LINCE, the Facens Student Innovation and Competitions Lab (3D modeling, mechanical tuning and electronics integration)
-- 🔬 **Research:** teleoperated AGV with augmented reality, built with Python, Flask, OpenCV and Kinect v1
-- 💻 **Portfolio:** REST APIs in C#/.NET, Java/Spring and Python/Flask backed by MariaDB, PostgreSQL and MongoDB; PID line-follower firmware (C++/ESP32); computer vision (OpenCV); predictive maintenance with scikit-learn. All tested in CI
-- 🏆 **Competitions:** 8 robotics competitions since 2024 with OmegaBotz, winning trophies as a team
-- 🌎 **Languages:** Portuguese (native), English (advanced), Spanish (intermediate), Japanese (basic)
-- 📫 **Open to new opportunities.** Reach me at [kvictor727@gmail.com](mailto:kvictor727@gmail.com) or see my [online resume](https://kauan-v-marques.github.io/curriculo/?lang=en).
+-  **Now:** sustaining engineering intern, developing and maintaining software for traffic signal systems
+-  **Robotics:** electronics captain of the OmegaBotz team, leading circuits and embedded systems
+-  **Before:** project intern at LINCE, the Facens Student Innovation and Competitions Lab (3D modeling, mechanical tuning and electronics integration)
+-  **Research:** teleoperated AGV with augmented reality, built with Python, Flask, OpenCV and Kinect v1
+-  **Portfolio:** REST APIs in C#/.NET, Java/Spring and Python/Flask backed by MariaDB, PostgreSQL and MongoDB; PID line-follower firmware (C++/ESP32); computer vision (OpenCV); predictive maintenance with scikit-learn. All tested in CI
+-  **Competitions:** 8 robotics competitions since 2024 with OmegaBotz, winning trophies as a team
+-  **Languages:** Portuguese (native), English (advanced), Spanish (intermediate), Japanese (basic)
+-  **Open to new opportunities.** Reach me at [kvictor727@gmail.com](mailto:kvictor727@gmail.com) or see my [online resume](https://kauan-v-marques.github.io/curriculo/?lang=en).
