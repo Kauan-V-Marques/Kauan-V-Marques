@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 252" role="img" aria-label="17 projetos públicos, 8 competições de robótica, 4 idiomas, 8º semestre de Engenharia da Computação">
+<defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58A6FF"/><stop offset="1" stop-color="#1F6FEB"/></linearGradient></defs>
+<style>
+  .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace; }
+  .sans { font-family: "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+
+  .card { fill: #0D1117; stroke: #30363D; stroke-width: 1.5; opacity: 0; animation: fade .8s ease-out forwards; }
+  .ring { animation: fill 2s cubic-bezier(.3,.7,.2,1) forwards; }
+  @keyframes fill { to { stroke-dashoffset: var(--to); } }
+  @media (prefers-reduced-motion: reduce) { .ring { stroke-dashoffset: var(--to) !important; } }
+  .num { font-size: 46px; font-weight: 800; fill: #FFFFFF; opacity: 0; animation: fade .8s ease-out forwards; }
+  .lbl { font-size: 15px; fill: #8B949E; opacity: 0; animation: fade .8s ease-out forwards; }
+  @keyframes fade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+</style>
+<g>
+  <rect x="15" y="12" width="270" height="228" rx="16" class="card" style="animation-delay:0.20s"/>
+  <circle cx="150" cy="100" r="54" fill="none" stroke="#1F6FEB" stroke-opacity=".18" stroke-width="7"/>
+  <circle class="ring" cx="150" cy="100" r="54" fill="none" stroke="url(#rg)" stroke-width="7" stroke-linecap="round"
+    stroke-dasharray="339.3" stroke-dashoffset="339.3" transform="rotate(-90 150 100)" style="--c:339.3;--to:50.9;animation-delay:0.40s"/>
+  <text class="sans num" x="150" y="116" text-anchor="middle" style="animation-delay:0.70s">17</text>
+  <text class="mono lbl" x="150" y="212" text-anchor="middle" style="animation-delay:0.90s">projetos públicos</text>
+</g>
+<g>
+  <rect x="315" y="12" width="270" height="228" rx="16" class="card" style="animation-delay:0.45s"/>
+  <circle cx="450" cy="100" r="54" fill="none" stroke="#1F6FEB" stroke-opacity=".18" stroke-width="7"/>
+  <circle class="ring" cx="450" cy="100" r="54" fill="none" stroke="url(#rg)" stroke-width="7" stroke-linecap="round"
+    stroke-dasharray="339.3" stroke-dashoffset="339.3" transform="rotate(-90 450 100)" style="--c:339.3;--to:67.9;animation-delay:0.65s"/>
+  <text class="sans num" x="450" y="116" text-anchor="middle" style="animation-delay:0.95s">8</text>
+  <text class="mono lbl" x="450" y="212" text-anchor="middle" style="animation-delay:1.15s">competições de robótica</text>
+</g>
+<g>
+  <rect x="615" y="12" width="270" height="228" rx="16" class="card" style="animation-delay:0.70s"/>
+  <circle cx="750" cy="100" r="54" fill="none" stroke="#1F6FEB" stroke-opacity=".18" stroke-width="7"/>
+  <circle class="ring" cx="750" cy="100" r="54" fill="none" stroke="url(#rg)" stroke-width="7" stroke-linecap="round"
+    stroke-dasharray="339.3" stroke-dashoffset="339.3" transform="rotate(-90 750 100)" style="--c:339.3;--to:169.6;animation-delay:0.90s"/>
+  <text class="sans num" x="750" y="116" text-anchor="middle" style="animation-delay:1.20s">4</text>
+  <text class="mono lbl" x="750" y="212" text-anchor="middle" style="animation-delay:1.40s">idiomas</text>
+</g>
+<g>
+  <rect x="915" y="12" width="270" height="228" rx="16" class="card" style="animation-delay:0.95s"/>
+  <circle cx="1050" cy="100" r="54" fill="none" stroke="#1F6FEB" stroke-opacity=".18" stroke-width="7"/>
+  <circle class="ring" cx="1050" cy="100" r="54" fill="none" stroke="url(#rg)" stroke-width="7" stroke-linecap="round"
+    stroke-dasharray="339.3" stroke-dashoffset="339.3" transform="rotate(-90 1050 100)" style="--c:339.3;--to:33.9;animation-delay:1.15s"/>
+  <text class="sans num" x="1050" y="116" text-anchor="middle" style="animation-delay:1.45s">8º</text>
+  <text class="mono lbl" x="1050" y="212" text-anchor="middle" style="animation-delay:1.65s">semestre de Engenharia</text>
+</g>
+</svg>

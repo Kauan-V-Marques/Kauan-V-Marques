@@ -1,4 +1,6 @@
-<h1 align="center">Olá, eu sou o Kauan</h1>
+<p align="center">
+  <img src="assets/hero.svg" alt="Kauan Victor Marques · Engenharia da Computação · Software, dados e robótica" width="100%">
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Back-end+em+C%23%2F.NET%2C+Java%2FSpring+e+Python;Engenharia+de+dados+com+dbt+e+Power+BI;Microsservi%C3%A7os%2C+Kubernetes+e+Terraform;Rob%C3%B3tica%2C+embarcados+e+vis%C3%A3o+computacional" alt="Back-end, engenharia de dados, infraestrutura e robótica">
@@ -22,9 +24,13 @@
 
 <p align="center"><a href="#english">English version below</a></p>
 
----
+<p align="center">
+  <img src="assets/terminal.svg" alt="Terminal animado: whoami, stack e status" width="85%">
+</p>
 
-### Sobre mim
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
+<p align="center"><img src="assets/h-sobre.svg" alt="Sobre mim" width="100%"></p>
 
 Estou no 8º semestre de Engenharia da Computação na Facens. Gosto de desenvolver em várias frentes: programação, eletrônica, mecânica e design. Para mim, engenharia é resolver problemas, e é isso que me motiva: quanto maior o desafio, melhor.
 
@@ -36,33 +42,21 @@ Estou no 8º semestre de Engenharia da Computação na Facens. Gosto de desenvol
 - **Idiomas:** português nativo, inglês avançado, espanhol intermediário e japonês básico
 - **Aberto a novas oportunidades**
 
-### Tecnologias
+<p align="center"><img src="assets/h-tecnologias.svg" alt="Tecnologias" width="100%"></p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cs,java,c,cpp,ruby,html,css,react&perline=11" alt="Python, TypeScript, JavaScript, C#, C, C++, Java, Ruby, HTML, CSS, React"><br>
-  <img src="https://skillicons.dev/icons?i=nodejs,dotnet,spring,flask,fastapi,sklearn,opencv,arduino,rabbitmq,postgres,mysql&perline=11" alt="Node.js, .NET, Spring, Flask, FastAPI, scikit-learn, OpenCV, Arduino, RabbitMQ, PostgreSQL, MySQL/MariaDB"><br>
-  <img src="https://skillicons.dev/icons?i=mongodb,docker,kubernetes,terraform,githubactions,linux,git,github,maven,vscode,ps&perline=11" alt="MongoDB, Docker, Kubernetes, Terraform, GitHub Actions, Linux, Git, GitHub, Maven, VS Code, Photoshop">
-</p>
+<p align="center"><img src="assets/stack.svg" alt="Tecnologias: linguagens, back-end, front-end, bancos, dados, infra e hardware" width="100%"></p>
 
-**Bancos de dados:** MariaDB/MySQL, PostgreSQL, MongoDB, TimescaleDB e SQL (procedures, triggers, funções de janela)<br>
-**Dados:** dbt, DuckDB, pandas, Jupyter e Power BI (TMDL/DAX)<br>
-**Infraestrutura e mensageria:** Docker, Kubernetes, Helm, Terraform, RabbitMQ e MQTT<br>
-**Hardware:** modelagem 3D (CAD), Altium Designer, circuitos eletrônicos, sistemas embarcados (Arduino, ESP32, PlatformIO)<br>
-**Também:** Assembly, Pascal e Excel (VBA)
+<p align="center"><sub>Também: SQL (procedures, triggers, funções de janela), Power BI (TMDL/DAX) e Excel (VBA)</sub></p>
 
-### Projetos em destaque
+<p align="center"><img src="assets/h-projetos.svg" alt="Projetos em destaque" width="100%"></p>
 
-**[AGV Teleoperado com Realidade Aumentada](https://github.com/Kauan-V-Marques/AGV)**<br>
-Interface web para pilotar a distância um AGV (veículo guiado automaticamente) de baixo custo, com vídeo RGB, mapa de profundidade do Kinect v1 e HUD de telemetria sobre o vídeo. O AGV aprende a dirigir com o operador e mapeia o ambiente sem encoders. Projeto de extensão desenvolvido em equipe e base de um artigo de pesquisa.<br>
-`Python` `Flask` `OpenCV` `NumPy` `Kinect v1` `Linux` `GitHub Actions`
+<table>
+<tr><td width="50%"><a href="https://github.com/Kauan-V-Marques/AGV"><img src="assets/card-agv.svg" alt="AGV Teleoperado" width="100%"></a></td><td width="50%"><a href="https://github.com/Kauan-V-Marques/pipeline-energia-ons"><img src="assets/card-pipeline-energia-ons.svg" alt="pipeline-energia-ons" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Kauan-V-Marques/pedidos-microsservicos"><img src="assets/card-pedidos-microsservicos.svg" alt="pedidos-microsservicos" width="100%"></a></td><td width="50%"><a href="https://github.com/Kauan-V-Marques/infra-kubernetes-terraform"><img src="assets/card-infra-kubernetes-terraform.svg" alt="infra-kubernetes-terraform" width="100%"></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/Kauan-V-Marques/almoxarifado-robotica"><img src="assets/card-almoxarifado-robotica.svg" alt="almoxarifado-robotica" width="100%"></a></td><td width="50%"><a href="https://github.com/Kauan-V-Marques/monitoramento-iot"><img src="assets/card-monitoramento-iot.svg" alt="monitoramento-iot" width="100%"></a></td></tr>
+</table>
 
-| Projeto | O que faz | Tecnologias |
-|---|---|---|
-| [**pipeline-energia-ons**](https://github.com/Kauan-V-Marques/pipeline-energia-ons) | Pipeline com dados abertos do ONS, testes de qualidade e modelo do Power BI. [Relatório](https://kauan-v-marques.github.io/pipeline-energia-ons/) atualizado todo mês | Python · dbt · DuckDB · Power BI |
-| [**pedidos-microsservicos**](https://github.com/Kauan-V-Marques/pedidos-microsservicos) | Microsserviços em três linguagens: saga com compensação, outbox transacional, consumidores idempotentes e DLQ | TypeScript · Python · C# · RabbitMQ |
-| [**infra-kubernetes-terraform**](https://github.com/Kauan-V-Marques/infra-kubernetes-terraform) | Almoxarifado no Kubernetes. O CI sobe um cluster kind e testa rollout sem downtime, queda do banco e isolamento de rede | Kubernetes · Helm · Terraform · Gateway API |
-| [**almoxarifado-robotica**](https://github.com/Kauan-V-Marques/almoxarifado-robotica) | Almoxarifado da equipe de robótica com login, papéis e refresh token rotativo. [Demo no ar](https://kauan-v-marques.github.io/almoxarifado-robotica/) | TypeScript · React · Fastify · PostgreSQL |
-| [**monitoramento-iot**](https://github.com/Kauan-V-Marques/monitoramento-iot) | IoT de ponta a ponta para monitorar máquinas, com alertas e painel ao vivo | ESP32 · MQTT · FastAPI · TimescaleDB |
+<p align="center"><sub>Relatório do pipeline de energia: <a href="https://kauan-v-marques.github.io/pipeline-energia-ons/">kauan-v-marques.github.io/pipeline-energia-ons</a> · Demo do almoxarifado: <a href="https://kauan-v-marques.github.io/almoxarifado-robotica/">kauan-v-marques.github.io/almoxarifado-robotica</a></sub></p>
 
 <details>
 <summary><b>Mais projetos: back-end, bancos de dados, robótica, IA e front-end</b></summary>
@@ -97,21 +91,29 @@ Cada projeto (menos o currículo) tem testes automatizados rodando no **GitHub A
 
 <sub>Primeiros projetos: [jogo da velha em C](https://github.com/Kauan-V-Marques/jogo-da-velha-c) e [estudos de Python](https://github.com/Kauan-V-Marques/Python-aulas).</sub>
 
-### Conquistas
+<p align="center"><img src="assets/h-numeros.svg" alt="Em números" width="100%"></p>
 
-- **Competições de robótica** com a equipe OmegaBotz, com troféus conquistados em equipe:
-  - RSM Challenge Internacional: 2024, 2025 e 2026 (Mogi das Cruzes, SP)
-  - RoboCore Experience na Campus Party Brasil: CPBR16 (2024, São Paulo) e CPBR17 (2025, Brasília)
-  - IRONCup 2025 (Inatel, Santa Rita do Sapucaí, MG)
-  - RoboChallenge Brasil 2025 (São Caetano do Sul, SP)
-  - RoboCore Experience 2026 (Instituto Mauá de Tecnologia, SP)
-- **17º lugar** na Maratona de Programação da Facens (2023)
+<p align="center"><img src="assets/numeros.svg" alt="17 projetos públicos, 8 competições de robótica, 4 idiomas, 8º semestre" width="100%"></p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kauan-V-Marques/Kauan-V-Marques/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kauan-V-Marques/Kauan-V-Marques/output/github-snake.svg">
+    <img alt="Animação das contribuições" src="https://raw.githubusercontent.com/Kauan-V-Marques/Kauan-V-Marques/output/github-snake.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center"><img src="assets/h-conquistas.svg" alt="Conquistas" width="100%"></p>
+
+<p align="center"><img src="assets/conquistas.svg" alt="Linha do tempo das competições de robótica e programação de 2023 a 2026" width="100%"></p>
+
+<p align="center"><sub>Competições de robótica com a equipe OmegaBotz, com troféus conquistados em equipe.</sub></p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 <a id="english"></a>
 
-### English
+<p align="center"><img src="assets/h-english.svg" alt="English" width="100%"></p>
 
 I'm a Computer Engineering student at Facens (Sorocaba, Brazil), in my 8th semester. I love building across disciplines: software, electronics, mechanics and design. To me, engineering is about solving problems, and that's what drives me: the bigger the challenge, the better.
 
@@ -123,3 +125,7 @@ I'm a Computer Engineering student at Facens (Sorocaba, Brazil), in my 8th semes
 - **Competitions:** 8 robotics competitions since 2024 with OmegaBotz, winning trophies as a team
 - **Languages:** Portuguese (native), English (advanced), Spanish (intermediate), Japanese (basic)
 - **Open to new opportunities.** Reach me at [kvictor727@gmail.com](mailto:kvictor727@gmail.com) or see my [online resume](https://kauan-v-marques.github.io/curriculo/?lang=en).
+
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="100%">
+</p>
