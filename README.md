@@ -97,9 +97,9 @@ Cada projeto (menos o currículo) tem testes automatizados rodando no **GitHub A
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kauan-V-Marques/Kauan-V-Marques/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kauan-V-Marques/Kauan-V-Marques/output/github-snake.svg">
-    <img alt="Animação das contribuições" src="https://raw.githubusercontent.com/Kauan-V-Marques/Kauan-V-Marques/output/github-snake.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kauan-V-Marques/Kauan-V-Marques/refs/heads/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kauan-V-Marques/Kauan-V-Marques/refs/heads/output/github-snake.svg">
+    <img alt="Animação das contribuições" src="https://raw.githubusercontent.com/Kauan-V-Marques/Kauan-V-Marques/refs/heads/output/github-snake.svg" width="100%">
   </picture>
 </p>
 
