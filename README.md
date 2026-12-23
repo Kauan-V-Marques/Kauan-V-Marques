@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/21-projetos%20p%C3%BAblicos-0D1117?style=flat-square&labelColor=1F6FEB" alt="21 projetos públicos">
+  <img src="https://img.shields.io/badge/29-projetos%20p%C3%BAblicos-0D1117?style=flat-square&labelColor=1F6FEB" alt="29 projetos públicos">
   <img src="https://img.shields.io/badge/GitHub%20Actions-testes%20automatizados-0D1117?style=flat-square&labelColor=2EA043&logo=githubactions&logoColor=white" alt="Testes automatizados no GitHub Actions">
   <img src="https://img.shields.io/badge/8-competi%C3%A7%C3%B5es%20de%20rob%C3%B3tica-0D1117?style=flat-square&labelColor=D29922" alt="8 competições de robótica">
   <img src="https://img.shields.io/badge/PT%20%C2%B7%20EN%20%C2%B7%20ES%20%C2%B7%20JA-idiomas-0D1117?style=flat-square&labelColor=8957E5" alt="Idiomas: português, inglês, espanhol e japonês">
@@ -77,8 +77,19 @@ Estou no 8º semestre de Engenharia da Computação na Facens. Gosto de desenvol
 | [**airflow-bcb-indicadores**](https://github.com/Kauan-V-Marques/airflow-bcb-indicadores) | Pipeline com dados do Banco Central: Selic, IPCA, dólar e juro real | Python · Airflow 3 · DuckDB · SQL |
 | [**funil-crm-salesforce**](https://github.com/Kauan-V-Marques/funil-crm-salesforce) | Funil de vendas, conversão e negócios parados, com dados sintéticos no formato do Salesforce | SQL · DuckDB · Python |
 | [**azure-datalake-terraform**](https://github.com/Kauan-V-Marques/azure-datalake-terraform) | Data lake na Azure como código, com testes que rodam sem conta | Terraform · Azure |
+| [**lakehouse-spark-delta**](https://github.com/Kauan-V-Marques/lakehouse-spark-delta) | Lakehouse em camadas, com histórico de clientes (SCD2) e quarentena de dados ruins | PySpark · Delta Lake |
+| [**integracao-sap-mm-analytics**](https://github.com/Kauan-V-Marques/integracao-sap-mm-analytics) | Compras e estoque: entregas no prazo, giro e curva ABC, com dados sintéticos no formato do SAP MM | SQL · DuckDB · Python |
+| [**streamlit-combustiveis-anp**](https://github.com/Kauan-V-Marques/streamlit-combustiveis-anp) | Painel de preços de combustíveis no formato da ANP, com amostra sintética | Python · Streamlit · pandas |
 
-#### Robótica, visão computacional e IA
+#### Indústria, finanças e automação
+
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [**otimizacao-pcp**](https://github.com/Kauan-V-Marques/otimizacao-pcp) | Planejamento da produção: MRP, lotes, capacidade e sequenciamento das máquinas | Python · OR-Tools |
+| [**automacao-excel-vba**](https://github.com/Kauan-V-Marques/automacao-excel-vba) | Relatório mensal automático no Excel, com as mesmas regras testadas em Python | VBA · Excel · Python |
+| [**calculadora-renda-fixa**](https://github.com/Kauan-V-Marques/calculadora-renda-fixa) | Tesouro Direto, CDB x LCI/LCA com imposto e duration | Python · Streamlit |
+
+#### Robótica, IA e algoritmos
 
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
@@ -86,6 +97,8 @@ Estou no 8º semestre de Engenharia da Computação na Facens. Gosto de desenvol
 | [**robo-sumo-firmware**](https://github.com/Kauan-V-Marques/robo-sumo-firmware) | Estratégia de robô de mini sumô, testada em um ringue simulado | C++ · Arduino · ESP32 · PlatformIO |
 | [**visao-computacional-opencv**](https://github.com/Kauan-V-Marques/visao-computacional-opencv) | Rastreamento de objetos por cor e leitura de linha para robô seguidor | Python · OpenCV · NumPy |
 | [**previsao-falhas-ml**](https://github.com/Kauan-V-Marques/previsao-falhas-ml) | Manutenção preditiva: prevê 85% das falhas de máquinas com 91% de precisão | scikit-learn · pandas · Jupyter · Flask |
+| [**classificador-chamados-ia**](https://github.com/Kauan-V-Marques/classificador-chamados-ia) | Classifica chamados em português por categoria e prioridade, treinado com dados sintéticos | scikit-learn · FastAPI · Docker |
+| [**maratona-algoritmos**](https://github.com/Kauan-V-Marques/maratona-algoritmos) | Biblioteca de algoritmos com 16 problemas resolvidos e testes de estresse | C++17 · CMake |
 
 #### Front-end
 
@@ -102,7 +115,7 @@ Cada projeto (menos o currículo) tem testes automatizados rodando no **GitHub A
 
 <p align="center"><img src="assets/h-numeros.svg" alt="Em números" width="100%"></p>
 
-<p align="center"><img src="assets/numeros.svg" alt="21 projetos públicos, 8 competições de robótica, 4 idiomas, 8º semestre" width="100%"></p>
+<p align="center"><img src="assets/numeros.svg" alt="29 projetos públicos, 8 competições de robótica, 4 idiomas, 8º semestre" width="100%"></p>
 
 <p align="center">
   <picture>
