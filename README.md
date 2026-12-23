@@ -59,7 +59,7 @@ Estou no 8º semestre de Engenharia da Computação na Facens. Gosto de desenvol
 <p align="center"><sub>Relatório do pipeline de energia: <a href="https://kauan-v-marques.github.io/pipeline-energia-ons/">kauan-v-marques.github.io/pipeline-energia-ons</a> · Demo do almoxarifado: <a href="https://kauan-v-marques.github.io/almoxarifado-robotica/">kauan-v-marques.github.io/almoxarifado-robotica</a></sub></p>
 
 <details>
-<summary><b>Mais projetos: back-end, bancos de dados, robótica, IA e front-end</b></summary>
+<summary><b>Mais projetos: back-end, dados, nuvem, indústria, robótica, IA e front-end</b></summary>
 
 #### Back-end e bancos de dados
 
@@ -143,7 +143,7 @@ I'm a Computer Engineering student at Facens (Sorocaba, Brazil), in my 8th semes
 - **Robotics:** electronics captain of the OmegaBotz team, leading circuits and embedded systems
 - **Before:** project intern at LINCE, the Facens Student Innovation and Competitions Lab (3D modeling, mechanical tuning and electronics integration)
 - **Research:** teleoperated AGV with augmented reality, built with Python, Flask, OpenCV and Kinect v1
-- **Portfolio:** a data pipeline on Brazilian open energy data (Python, dbt, DuckDB, Power BI); microservices with RabbitMQ (saga, outbox); Kubernetes with Helm and Terraform; a full-stack TypeScript app (React, Fastify, PostgreSQL); REST APIs in C#/.NET, Java/Spring and Python/Flask; end-to-end IoT (ESP32, MQTT, FastAPI, TimescaleDB); PID line-follower firmware (C++/ESP32); computer vision (OpenCV); predictive maintenance with scikit-learn. All tested in CI
+- **Portfolio:** a data pipeline on Brazilian open energy data (Python, dbt, DuckDB, Power BI); microservices with RabbitMQ (saga, outbox); Kubernetes with Helm and Terraform; a full-stack TypeScript app (React, Fastify, PostgreSQL); REST APIs in C#/.NET, Java/Spring and Python/Flask; end-to-end IoT (ESP32, MQTT, FastAPI, TimescaleDB); PID line-follower firmware (C++/ESP32); computer vision (OpenCV); predictive maintenance with scikit-learn; a Spark and Delta Lake lakehouse; an Airflow pipeline on Central Bank data; an Azure data lake in Terraform; SAP- and Salesforce-shaped analytics in SQL; production planning with OR-Tools; Excel/VBA automation; and a C++17 algorithms library. All with automated tests in CI
 - **Competitions:** 8 robotics competitions since 2024 with OmegaBotz, winning trophies as a team
 - **Languages:** Portuguese (native), English (advanced), Spanish (intermediate), Japanese (basic)
 - **Open to new opportunities.** Reach me at [kvictor727@gmail.com](mailto:kvictor727@gmail.com) or see my [online resume](https://kauan-v-marques.github.io/curriculo/?lang=en).
