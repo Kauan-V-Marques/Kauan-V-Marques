@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/17-projetos%20p%C3%BAblicos-0D1117?style=flat-square&labelColor=1F6FEB" alt="17 projetos públicos">
+  <img src="https://img.shields.io/badge/21-projetos%20p%C3%BAblicos-0D1117?style=flat-square&labelColor=1F6FEB" alt="21 projetos públicos">
   <img src="https://img.shields.io/badge/GitHub%20Actions-testes%20automatizados-0D1117?style=flat-square&labelColor=2EA043&logo=githubactions&logoColor=white" alt="Testes automatizados no GitHub Actions">
   <img src="https://img.shields.io/badge/8-competi%C3%A7%C3%B5es%20de%20rob%C3%B3tica-0D1117?style=flat-square&labelColor=D29922" alt="8 competições de robótica">
   <img src="https://img.shields.io/badge/PT%20%C2%B7%20EN%20%C2%B7%20ES%20%C2%B7%20JA-idiomas-0D1117?style=flat-square&labelColor=8957E5" alt="Idiomas: português, inglês, espanhol e japonês">
@@ -70,11 +70,20 @@ Estou no 8º semestre de Engenharia da Computação na Facens. Gosto de desenvol
 | [**robotica-api-flask**](https://github.com/Kauan-V-Marques/robotica-api-flask) | Competições de robótica com ranking calculado por pipelines de agregação | Python · Flask · MongoDB · Pydantic |
 | [**oficina-sql-mariadb**](https://github.com/Kauan-V-Marques/oficina-sql-mariadb) | Banco de uma oficina com triggers, procedures, views e 30 testes em SQL | SQL · MariaDB |
 
+#### Dados e nuvem
+
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [**airflow-bcb-indicadores**](https://github.com/Kauan-V-Marques/airflow-bcb-indicadores) | Pipeline com dados do Banco Central: Selic, IPCA, dólar e juro real | Python · Airflow 3 · DuckDB · SQL |
+| [**funil-crm-salesforce**](https://github.com/Kauan-V-Marques/funil-crm-salesforce) | Funil de vendas, conversão e negócios parados, com dados sintéticos no formato do Salesforce | SQL · DuckDB · Python |
+| [**azure-datalake-terraform**](https://github.com/Kauan-V-Marques/azure-datalake-terraform) | Data lake na Azure como código, com testes que rodam sem conta | Terraform · Azure |
+
 #### Robótica, visão computacional e IA
 
 | Projeto | O que faz | Tecnologias |
 |---|---|---|
 | [**seguidor-linha-pid**](https://github.com/Kauan-V-Marques/seguidor-linha-pid) | Firmware de robô seguidor de linha com PID, máquina de estados e testes no PC | C++ · Arduino · ESP32 · PlatformIO |
+| [**robo-sumo-firmware**](https://github.com/Kauan-V-Marques/robo-sumo-firmware) | Estratégia de robô de mini sumô, testada em um ringue simulado | C++ · Arduino · ESP32 · PlatformIO |
 | [**visao-computacional-opencv**](https://github.com/Kauan-V-Marques/visao-computacional-opencv) | Rastreamento de objetos por cor e leitura de linha para robô seguidor | Python · OpenCV · NumPy |
 | [**previsao-falhas-ml**](https://github.com/Kauan-V-Marques/previsao-falhas-ml) | Manutenção preditiva: prevê 85% das falhas de máquinas com 91% de precisão | scikit-learn · pandas · Jupyter · Flask |
 
@@ -93,7 +102,7 @@ Cada projeto (menos o currículo) tem testes automatizados rodando no **GitHub A
 
 <p align="center"><img src="assets/h-numeros.svg" alt="Em números" width="100%"></p>
 
-<p align="center"><img src="assets/numeros.svg" alt="17 projetos públicos, 8 competições de robótica, 4 idiomas, 8º semestre" width="100%"></p>
+<p align="center"><img src="assets/numeros.svg" alt="21 projetos públicos, 8 competições de robótica, 4 idiomas, 8º semestre" width="100%"></p>
 
 <p align="center">
   <picture>
